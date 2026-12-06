@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>ENZIWA open tote bag, wing handle version</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#2b2622;--blue:#116B9E;--paper:#F2EACF}
+  body{margin:0;background:var(--paper);font:16px/1.6 system-ui,sans-serif;color:var(--ink)}
+  .wrap{max-width:1100px;margin:0 auto;padding:30px 24px 60px}
+  h1{font-family:Jost;font-weight:400;color:var(--blue);margin:0 0 6px;font-size:34px}
+  h2{font-family:Jost;font-weight:500;color:var(--blue);margin:44px 0 8px;font-size:24px}
+  p{max-width:760px}
+  .card{background:#fffaf0;border-radius:14px;box-shadow:0 2px 10px #0002;padding:18px}
+  .nums{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}
+  .num{background:#fffaf0;border-radius:12px;padding:12px 18px;box-shadow:0 1px 6px #0002;min-width:150px}
+  .num b{display:block;font-family:Jost;font-size:26px;font-weight:500;color:var(--blue)}
+  .num span{font-size:13px;color:#7b6c55}
+  .stage{height:560px;perspective:1700px;position:relative;overflow:hidden;cursor:grab;background:radial-gradient(#fffaf0,#efe4c6);border-radius:14px}
+  .scene{position:absolute;left:50%;top:58%;width:0;height:0;transform-style:preserve-3d}
+  .seg{position:absolute;transform-style:preserve-3d}
+  .seg>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+  button{font:15px Jost;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:8px 14px;cursor:pointer}
+  button.alt{background:#7b6c55}
+  input[type=range]{flex:1;min-width:200px}
+  .step{font-family:Jost;font-size:18px;color:var(--blue);min-height:56px;margin-top:10px}
+  .key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin-top:10px}
+  .key i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px;border:1px solid #0003}
+  svg text{font-family:Jost}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Open tote bag, wing handle version</h1>
+<p>The next round of the open tote. Still two crossing pieces and no glue, but the separate handle cap is gone. On each side of the bag, the first wing to wrap round carries its own handle, which sits over the bag's handle and doubles it. The second wing wraps over the top, and both handles go up through its slit together. The corners are no longer creased: only the base edges are scored, and the paper curves softly round the box.</p>
+
+<div class="nums">
+  <div class="num"><b>171 x 91</b><span>base in mm, corners rounded</span></div>
+  <div class="num"><b>112.5 mm</b><span>wall height (box 75 x 1.5)</span></div>
+  <div class="num"><b>171 x 436</b><span>handle strip, 1 per bag</span></div>
+  <div class="num"><b>516 x 398</b><span>end piece with wing handles, 1 per bag</span></div>
+  <div class="num"><b>4 bags</b><span>per 100 x 120 cm sheet</span></div>
+  <div class="num"><b>250 UGX</b><span>paper per bag, no third piece</span></div>
+</div>
+
+<h2>Watch it fold</h2>
+<div class="card">
+  <div class="stage" id="stage"><div class="scene" id="scene"></div></div>
+  <div class="controls">
+    <button id="play">Play</button>
+    <button class="alt" id="prev">Step back</button>
+    <button class="alt" id="next">Next step</button>
+    <input type="range" id="slider" min="0" max="1000" value="0">
+    <button class="alt" id="colours">Show real kraft</button>
+  </div>
+  <div class="step" id="stepText"></div>
+  <div class="key" id="key"></div>
+  <p style="font-size:14px;color:#7b6c55;margin:6px 0 0">Drag the picture to turn the bag round.</p>
+</div>
+
+<h2>The two flat pieces</h2>
+<p>Solid lines are cut. Red dashes are the only engraved folds, along the edges of the base. The pale bands at the corners of the end piece are left unscored, so the paper bends round the box in a soft curve. The base corners are rounded to match. On each side of the bag there is one wing with a handle (pink) and one wing with a slit (thick black line). The end piece is the same if you turn it upside down, which is what makes the handles land on opposite sides.</p>
+<p>The ENZIWA logo (blue) is engraved on the two second wings, the ones that wrap round last. They are the top layer on each side, so the logo is always on show, 7 cm wide, just under the top edge and close to the side edge where the wing comes round the corner. The first wings are mostly covered, so they are left plain. The engraving has to land on the outside of the bag, and the laser only works on the face that is up. So these drawings and the sheet show the pieces from the outside, the way Lydia lays the sheet on the bed. The logo is a light engraving, just enough to darken the kraft, not to cut into it.</p>
+<div class="card"><svg id="plan" viewBox="-200 -190 760 470" style="width:100%;max-height:760px"></svg></div>
+
+<h2>On the sheet</h2>
+<p>The wing handles stick out about 5 cm from the end piece, one on the top left and one on the bottom right. In the two columns these come at different heights, so the right hand handles of the first column slide past the left hand handles of the second column in the same narrow gap. That keeps the sheet at 4 end pieces and 4 handle strips, which is 4 bags, with 8 mm between every piece and no third piece to cut.</p>
+<div class="card"><svg id="sheet" viewBox="-30 -30 1060 1260" style="width:100%;max-height:820px"></svg></div>
+
+<h2>How it locks</h2>
+<p>Take the front. The left end's wing wraps round first. It has no slit, just a handle shape on its top edge, and that handle lands right in front of the bag's own handle, so the handle is now two layers. Then the right end's wing wraps over it. That wing has the slit. Both handles go up through the slit together, so the second wing pins the first wing and the bag's wall in place, and the weight of the box pulls everything tighter when you lift. The back is the same, mirrored: the right end's wing carries the handle and the left end's wing has the slit.</p>
+
+<h2>What is still open</h2>
+<p>This is a first try at the idea, to be iterated. The soft corners need a real paper test: unscored 125 gsm may bend in a lumpy way rather than a clean curve, and a very light half engraving at the corners may be needed after all. The slits now take two layers of handle, so they are cut as slots about 1 mm wide. And the first wing has no slit of its own, so it is held only by the second wing and by its handle going through the slit; a test bag will show whether that is enough when the bag swings.</p>
+</div>
+
+<script>
+// ---------- dimensions in mm ----------
+const L = 171, W = 91, H = 112.5;          // base and wall height
+const R = 15;                              // soft corner radius (box corner still fits inside)
+const CA = Math.PI*R/2;                    // paper length used by each soft corner
+const HW = 104, HH = 60;                   // handle size
+const HOLE = {w:80, h:28, fromTop:14};     // hand hole sits 14 to 42 above the wall top
+const EAR = 12;                            // slit wings rise this far above the wall
+const WL = 145, WB = 10;                   // wing length along the face at the top and at the bottom
+const SLIT_UP = 5, SLIT_CLEAR = 3;
+const hx0 = (L - HW) / 2, hx1 = hx0 + HW;  // handle position on the face, from the bag corner
+const WH = H + EAR;
+// along a wing, distances are measured from where the wing starts, which is R along the face
+const tab0 = hx0 - R, tab1 = hx1 - R;                         // wing handle span on the wing
+const sl0 = hx0 - SLIT_CLEAR - R, sl1 = hx1 + SLIT_CLEAR - R; // slit span on the wing
+const yA = R - CA, yB = W - R + CA;        // where the wings start on the end piece (flat)
+// ENZIWA logo engraved on the outside of each second (outer) wing, centred on the bag face, just under the top edge
+const LOGO_D = 'M89.00 71.00 L8.00 71.00 L8.00 8.00 L97.00 8.00 L97.00 0.00 L0.00 0.00 L0.00 197.00 L97.00 197.00 L97.00 189.00 L8.00 189.00 L8.00 114.00 L89.00 114.00 Z M8.00 106.00 L8.00 79.00 L81.00 79.00 L81.00 106.00 Z M533.19 173.46 L465.93 0.00 L456.82 0.00 L533.20 197.00 L571.92 96.88 L611.00 197.00 L685.87 0.00 L676.78 0.00 L610.89 173.35 L576.46 85.14 L609.39 0.00 L534.11 0.00 L567.34 85.15 Z M597.18 8.00 L571.89 73.41 L546.36 8.00 Z M243.50 172.47 L127.67 0.00 L126.00 0.00 L126.00 197.00 L134.00 197.00 L134.00 151.23 L179.46 91.47 L250.33 197.00 L251.50 197.00 L251.50 0.00 L243.50 0.00 Z M134.00 23.78 L174.45 84.02 L134.00 137.19 Z M387.32 8.00 L355.76 61.63 L354.15 60.94 L353.34 60.63 L352.41 60.28 L351.59 60.01 L350.64 59.71 L349.80 59.47 L348.84 59.21 L347.99 59.01 L347.02 58.80 L346.17 58.64 L345.19 58.48 L344.33 58.35 L343.34 58.23 L342.47 58.15 L341.48 58.08 L340.49 58.03 L339.62 58.00 L338.75 58.00 L337.76 58.02 L336.76 58.06 L335.90 58.12 L334.91 58.21 L334.04 58.30 L333.06 58.44 L332.20 58.58 L331.22 58.75 L330.37 58.93 L329.52 59.12 L328.56 59.37 L327.72 59.60 L326.77 59.89 L325.94 60.16 L325.01 60.49 L324.08 60.85 L323.27 61.18 L322.36 61.58 L321.57 61.94 L320.02 62.72 L319.15 63.20 L318.39 63.63 L317.65 64.09 L316.81 64.62 L315.99 65.17 L315.28 65.68 L314.58 66.19 L313.79 66.80 L313.02 67.43 L312.36 68.00 L311.62 68.66 L310.98 69.25 L310.27 69.95 L309.67 70.57 L308.99 71.30 L308.41 71.95 L307.77 72.71 L307.23 73.39 L306.69 74.08 L306.10 74.88 L305.60 75.59 L305.05 76.41 L304.52 77.25 L304.07 78.00 L303.58 78.86 L303.17 79.63 L302.39 81.18 L301.97 82.09 L301.63 82.89 L301.30 83.69 L300.95 84.62 L300.62 85.56 L300.35 86.39 L300.07 87.34 L299.84 88.18 L299.60 89.14 L299.40 89.99 L299.21 90.96 L299.05 91.82 L298.92 92.68 L298.79 93.67 L298.68 94.65 L298.61 95.52 L298.56 96.39 L298.52 97.38 L298.50 98.25 L298.51 99.25 L298.53 100.11 L298.58 101.11 L298.65 101.97 L298.75 102.96 L298.85 103.83 L298.99 104.81 L299.16 105.79 L299.33 106.64 L299.54 107.62 L299.74 108.46 L300.00 109.42 L300.24 110.26 L300.54 111.20 L300.83 112.03 L301.17 112.96 L301.49 113.77 L302.18 115.37 L302.60 116.26 L302.99 117.04 L303.40 117.81 L303.88 118.68 L304.33 119.43 L304.85 120.27 L305.33 121.00 L305.89 121.82 L306.40 122.53 L307.00 123.32 L307.54 124.00 L308.17 124.76 L308.74 125.42 L309.41 126.16 L310.01 126.78 L310.72 127.49 L311.44 128.17 L312.08 128.76 L312.83 129.41 L313.50 129.96 L314.91 131.05 L276.10 197.00 L401.00 197.00 L401.00 189.00 L290.09 189.00 L321.78 135.15 L322.59 135.53 L323.50 135.92 L324.31 136.24 L325.24 136.59 L326.06 136.88 L327.01 137.18 L327.84 137.43 L328.80 137.69 L329.64 137.90 L330.61 138.12 L331.46 138.29 L332.44 138.47 L333.43 138.61 L334.29 138.73 L335.28 138.83 L336.14 138.90 L337.14 138.96 L338.01 138.99 L339.00 139.00 L339.87 138.99 L340.74 138.96 L341.73 138.91 L342.72 138.83 L343.71 138.73 L344.57 138.61 L345.56 138.47 L346.41 138.32 L347.39 138.12 L348.36 137.90 L349.20 137.69 L350.16 137.43 L350.99 137.18 L351.94 136.88 L352.76 136.59 L353.69 136.24 L354.50 135.92 L355.41 135.53 L356.20 135.16 L357.10 134.73 L357.87 134.33 L358.64 133.92 L359.50 133.43 L360.35 132.91 L361.19 132.38 L361.91 131.90 L362.72 131.32 L363.42 130.81 L364.21 130.20 L364.88 129.65 L365.64 129.00 L366.38 128.34 L367.02 127.75 L367.73 127.05 L368.33 126.43 L369.01 125.70 L369.59 125.05 L370.23 124.29 L370.77 123.61 L371.38 122.82 L371.90 122.12 L372.40 121.41 L372.95 120.59 L373.48 119.75 L373.93 119.00 L374.42 118.14 L374.83 117.37 L375.23 116.60 L375.66 115.70 L376.03 114.91 L376.42 114.00 L376.74 113.19 L377.09 112.26 L377.38 111.44 L377.68 110.49 L377.93 109.66 L378.19 108.70 L378.40 107.86 L378.62 106.89 L378.79 106.04 L378.97 105.06 L379.11 104.07 L379.23 103.21 L379.33 102.22 L379.40 101.36 L379.46 100.36 L379.49 99.49 L379.50 98.50 L379.49 97.63 L379.46 96.76 L379.41 95.77 L379.33 94.78 L379.23 93.79 L379.11 92.93 L378.97 91.94 L378.79 90.96 L378.62 90.11 L378.40 89.14 L378.19 88.30 L377.93 87.34 L377.68 86.51 L377.38 85.56 L377.09 84.74 L376.74 83.81 L376.42 83.00 L376.03 82.09 L375.66 81.30 L375.23 80.40 L374.83 79.63 L374.42 78.86 L373.93 78.00 L373.48 77.25 L372.95 76.41 L372.40 75.59 L371.90 74.88 L371.31 74.08 L370.77 73.39 L370.23 72.71 L369.59 71.95 L369.01 71.30 L368.33 70.57 L367.73 69.95 L367.02 69.25 L366.38 68.66 L365.64 68.00 L364.98 67.43 L364.21 66.80 L363.42 66.19 L362.68 65.65 L401.32 0.00 L277.00 0.00 L277.00 8.00 Z M371.49 99.10 L371.43 100.69 L371.28 102.28 L371.06 103.86 L370.75 105.43 L370.38 106.98 L369.92 108.51 L369.39 110.01 L368.79 111.49 L368.12 112.93 L367.38 114.35 L366.56 115.72 L365.69 117.05 L364.74 118.34 L363.74 119.58 L362.68 120.77 L361.55 121.90 L360.38 122.98 L359.15 124.00 L357.88 124.96 L356.56 125.85 L355.19 126.68 L353.79 127.44 L352.35 128.13 L350.88 128.75 L349.38 129.30 L347.86 129.77 L346.32 130.17 L344.75 130.49 L343.18 130.73 L341.59 130.90 L340.00 130.98 L338.40 130.99 L336.81 130.93 L335.22 130.78 L333.64 130.56 L332.07 130.25 L330.52 129.88 L328.99 129.42 L327.49 128.89 L326.01 128.29 L324.57 127.62 L323.15 126.88 L321.78 126.06 L320.45 125.19 L319.16 124.24 L317.92 123.24 L316.73 122.18 L315.60 121.05 L314.52 119.88 L313.50 118.65 L312.54 117.38 L311.65 116.06 L310.82 114.69 L310.06 113.29 L309.37 111.85 L308.75 110.38 L308.20 108.88 L307.73 107.36 L307.33 105.82 L307.01 104.25 L306.77 102.68 L306.60 101.09 L306.52 99.50 L306.51 97.90 L306.57 96.31 L306.72 94.72 L306.94 93.14 L307.25 91.57 L307.62 90.02 L308.08 88.49 L308.61 86.99 L309.21 85.51 L309.88 84.07 L310.62 82.65 L311.44 81.28 L312.31 79.95 L313.26 78.66 L314.26 77.42 L315.32 76.23 L316.45 75.10 L317.62 74.02 L318.85 73.00 L320.12 72.04 L321.44 71.15 L322.81 70.32 L324.21 69.56 L325.65 68.87 L327.12 68.25 L328.62 67.70 L330.14 67.23 L331.68 66.83 L333.25 66.51 L334.82 66.27 L336.41 66.10 L338.00 66.02 L339.60 66.01 L341.19 66.07 L342.78 66.22 L344.36 66.44 L345.93 66.75 L347.48 67.12 L349.01 67.58 L350.51 68.11 L351.99 68.71 L353.43 69.38 L354.85 70.12 L356.22 70.94 L357.55 71.81 L358.84 72.76 L360.08 73.76 L361.27 74.82 L362.40 75.95 L363.48 77.12 L364.50 78.35 L365.46 79.62 L366.35 80.94 L367.18 82.31 L367.94 83.71 L368.63 85.15 L369.25 86.62 L369.80 88.12 L370.27 89.64 L370.67 91.18 L370.99 92.75 L371.23 94.32 L371.40 95.91 L371.48 97.50 Z M436.00 197.00 L436.00 0.00 L428.00 0.00 L428.00 197.00 Z M678.36 197.00 L711.69 109.00 L775.66 109.00 L808.64 197.00 L817.72 197.00 L743.89 0.00 L669.27 197.00 Z M725.33 73.00 L743.85 24.11 L762.17 73.00 Z M722.30 81.00 L765.17 81.00 L772.66 101.00 L714.72 101.00 Z';
+const LOGO_VW = 817.72, LOGO_VH = 197;
+const LOGO_W = 70, LOGO_DOWN = 8;             // 70 mm wide, top of logo 8 mm below the wall top
+const LS = LOGO_W/LOGO_VW, LOGO_H = LOGO_VH*LS;
+const LOGO_U = 8;                             // start of logo along the wing: 8 mm in from the soft corner, near the side edge
+// drawn on the inside view of the paper, so it reads the right way round from the outside
+const logoLB = (x0,y0) => `translate(${x0},${y0}) scale(-1,1) rotate(90) scale(${LS})`;
+const logoPath = (tf, col) => `<path transform="${tf}" d="${LOGO_D}" fill="${col}" fill-rule="evenodd"/>`;
+
+const COL = { base:'#b98e5e', wall:'#5b8fb8', end:'#6f9a5a', wing:'#d9823b', handle:'#e2c044', tab:'#b0466e', kraft:'#c9a06a', kraftDark:'#b38a55' };
+let real = false;
+const fill = z => real ? (z==='wing'||z==='end'||z==='tab' ? COL.kraftDark : COL.kraft) : COL[z];
+
+// ---------- 3D model ----------
+const S = 1.35;
+const scene = document.getElementById('scene');
+const segs = [];
+function seg(parent, x, y, w, h, origin, zone, drawFn){
+  const d = document.createElement('div');
+  d.className = 'seg';
+  Object.assign(d.style,{left:x*S+'px',top:y*S+'px',width:w*S+'px',height:h*S+'px',transformOrigin:origin});
+  const s = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  s.setAttribute('viewBox',`0 0 ${w} ${h}`); s.setAttribute('preserveAspectRatio','none');
+  d.appendChild(s); parent.appendChild(d);
+  const o = {d, s, zone, drawFn}; segs.push(o); return o;
+}
+function redraw(){ segs.forEach(o => o.s.innerHTML = o.drawFn(fill(o.zone))); }
+const STK = 'stroke="#4d4133" stroke-width="0.7" stroke-linejoin="round"';
+const rectSVG = (w,h,rx=0) => f => `<rect x="0" y="0" width="${w}" height="${h}" rx="${rx}" fill="${f}" ${STK}/>`;
+const bandSVG = (w,h) => f => `<rect x="0" y="0" width="${w}" height="${h}" fill="${f}"/><path d="M0,0 V${h} M${w},0 V${h}" stroke="#4d4133" stroke-width="0.7"/>`;
+function handleSVG(up){
+  return f => {
+    const hy = up ? HH-HOLE.fromTop-HOLE.h : HOLE.fromTop;
+    const outer = up ? `M0,${HH} V8 Q0,0 8,0 H${HW-8} Q${HW},0 ${HW},8 V${HH} Z`
+                     : `M0,0 V${HH-8} Q0,${HH} 8,${HH} H${HW-8} Q${HW},${HH} ${HW},${HH-8} V0 Z`;
+    const x0 = (HW-HOLE.w)/2, r = HOLE.h/2;
+    const hole = `M${x0+r},${hy} H${x0+HOLE.w-r} A${r},${r} 0 0 1 ${x0+HOLE.w-r},${hy+HOLE.h} H${x0+r} A${r},${r} 0 0 1 ${x0+r},${hy} Z`;
+    return `<path d="${outer} ${hole}" fill="${f}" fill-rule="evenodd" ${STK}/>`;
+  };
+}
+// wing handle: HH across (sticking out past the wing's top edge), HW along the face
+function tabSVG(hingeRight){
+  return f => {
+    const r = HOLE.h/2, h0 = (HW-HOLE.w)/2;
+    const x0 = hingeRight ? HH-HOLE.fromTop-HOLE.h : HOLE.fromTop;
+    const outer = hingeRight ? `M${HH},0 H8 Q0,0 0,8 V${HW-8} Q0,${HW} 8,${HW} H${HH} Z`
+                             : `M0,0 H${HH-8} Q${HH},0 ${HH},8 V${HW-8} Q${HH},${HW} ${HH-8},${HW} H0 Z`;
+    const hole = `M${x0},${h0+r} A${r},${r} 0 0 1 ${x0+HOLE.h},${h0+r} V${h0+HOLE.w-r} A${r},${r} 0 0 1 ${x0},${h0+HOLE.w-r} Z`;
+    return `<path d="${outer} ${hole}" fill="${f}" fill-rule="evenodd" ${STK}/>`;
+  };
+}
+function polySVG(pts, slit, logoTf){
+  return f => `<polygon points="${pts.map(p=>p.join(',')).join(' ')}" fill="${f}" ${STK}/>` +
+    (slit ? `<line x1="${slit[0][0]}" y1="${slit[0][1]}" x2="${slit[1][0]}" y2="${slit[1][1]}" stroke="#2b1d10" stroke-width="2.2" stroke-linecap="round"/>` : '') +
+    (logoTf ? logoPath(logoTf, real ? '#6b4a2b' : '#2b2622') : '');
+}
+// a soft corner is a chain of thin bands that each turn a little
+const NC = 6, CS = CA/NC;
+function chain(parent, x, y, w, up, zone){
+  const out = []; let p = parent;
+  for(let i=0;i<NC;i++){
+    const s = up ? seg(p, i===0?x:0, i===0?y-CS:-CS, w, CS, '50% 100%', zone, bandSVG(w,CS))
+                 : seg(p, i===0?x:0, i===0?y:CS, w, CS, '50% 0%', zone, bandSVG(w,CS));
+    out.push(s); p = s.d;
+  }
+  return out;
+}
+
+const base  = seg(scene, -L/2, -W/2, L, W, '50% 50%', 'base', rectSVG(L,W,R));
+const front = seg(base.d, R, -H, L-2*R, H, '50% 100%', 'wall', rectSVG(L-2*R,H));
+const fHand = seg(front.d, hx0-R, -HH, HW, HH, '50% 100%', 'handle', handleSVG(true));
+const back  = seg(base.d, R, W, L-2*R, H, '50% 0%', 'wall', rectSVG(L-2*R,H));
+const bHand = seg(back.d, hx0-R, H, HW, HH, '50% 0%', 'handle', handleSVG(false));
+
+// left end: front wing (first, with handle), back wing (second, with slit)
+const endL = seg(base.d, -H, R, H, W-2*R, '100% 50%', 'end', rectSVG(H,W-2*R));
+const cLF = chain(endL.d, 0, 0, H, true, 'end');
+const wLF = seg(cLF[NC-1].d, 0, -WL, H, WL, '50% 100%', 'wing', polySVG([[0,0],[0,WL],[H,WL],[H,WL-WB]]));
+const tLF = seg(wLF.d, -HH, WL-tab1, HH, HW, '100% 50%', 'tab', tabSVG(true));
+const cLB = chain(endL.d, 0, W-2*R, H, false, 'end');
+const wLB = seg(cLB[NC-1].d, -EAR, CS, WH, WL, '50% 0%', 'wing', polySVG([[0,0],[0,WL],[WH,WB],[WH,0]], [[EAR-SLIT_UP,sl0],[EAR-SLIT_UP,sl1]], logoLB(EAR+LOGO_DOWN, LOGO_U)));
+// right end: front wing (second, with slit), back wing (first, with handle)
+const endR = seg(base.d, L, R, H, W-2*R, '0% 50%', 'end', rectSVG(H,W-2*R));
+const cRF = chain(endR.d, 0, 0, H, true, 'end');
+const wRF = seg(cRF[NC-1].d, 0, -WL, WH, WL, '50% 100%', 'wing', polySVG([[WH,0],[WH,WL],[0,WL],[0,WL-WB]], [[WH-EAR+SLIT_UP,WL-sl1],[WH-EAR+SLIT_UP,WL-sl0]], `translate(${WH},${WL}) rotate(180) ` + logoLB(EAR+LOGO_DOWN, LOGO_U)));
+const cRB = chain(endR.d, 0, W-2*R, H, false, 'end');
+const wRB = seg(cRB[NC-1].d, 0, CS, H, WL, '50% 0%', 'wing', polySVG([[H,0],[H,WL],[0,WB],[0,0]]));
+const tRB = seg(wRB.d, H, tab0, HH, HW, '0% 50%', 'tab', tabSVG(false));
+redraw();
+
+const clamp = v => Math.max(0, Math.min(1, v));
+const ease = t => t<.5 ? 2*t*t : 1-Math.pow(-2*t+2,2)/2;
+const NS = 6;
+const STEPS = [
+  'Step 1. Lay the end piece down, lay the handle strip across it so the two bases sit on top of each other, and fold the blue front and back walls up along the creased base edges.',
+  'Step 2. Fold the green end walls up from the base underneath. The orange wings stick out sideways.',
+  'Step 3. Push the yellow handles down into the bag. Then curve the first wing on each side round the corner and flat over the wall: on the front it is the left end\'s wing, on the back the right end\'s. Their pink handles land where the yellow handles go.',
+  'Step 4. Lift the yellow handles back up, behind the pink wing handles. Each handle is now two layers.',
+  'Step 5. Push both handles on each side down together, and curve the second wing on each side round the corner and over the top.',
+  'Step 6. Lift both handles up together through the slit in the second wing. That wing now pins everything, and the bag is locked.'
+];
+let P = 0, rotX = 62, rotZ = -28;
+const TAB_IN = -1;   // direction the wing handles fold into the bag
+function setP(p){
+  P = clamp(p);
+  const ph = k => ease(clamp(P*NS-k));
+  const a = ph(0), b = ph(1), c1 = ph(2), d1 = ph(3), c2 = ph(4), d2 = ph(5);
+  scene.style.transform = `rotateX(${rotX}deg) rotateZ(${rotZ}deg) translateZ(${-H*S*0.35*a}px)`;
+  front.d.style.transform = `rotateX(${-90*a}deg)`;
+  back.d.style.transform  = `rotateX(${90*a}deg)`;
+  endL.d.style.transform  = `rotateY(${90*b}deg)`;
+  endR.d.style.transform  = `rotateY(${-90*b}deg)`;
+  const hIn = Math.max(clamp(c1*3)*(1-d1), clamp(c2*3)*(1-d2));
+  fHand.d.style.transform = `translateZ(${-5.5*d2*S}px) rotateX(${-110*hIn}deg)`;
+  bHand.d.style.transform = `translateZ(${-5.5*d2*S}px) rotateX(${110*hIn}deg)`;
+  // first wings (with handles) curve round in step 3, second wings (with slits) in step 5
+  cLF.forEach(s => s.d.style.transform = `rotateX(${-90/NC*c1}deg)`);
+  cRB.forEach(s => s.d.style.transform = `rotateX(${90/NC*c1}deg)`);
+  cRF.forEach(s => s.d.style.transform = `rotateX(${-90/NC*c2}deg)`);
+  cLB.forEach(s => s.d.style.transform = `rotateX(${90/NC*c2}deg)`);
+  wLF.d.style.transform = `translateZ(${-1.5*c1*S}px)`;
+  wRB.d.style.transform = `translateZ(${-1.5*c1*S}px)`;
+  wRF.d.style.transform = `translateZ(${-3*c2*S}px)`;
+  wLB.d.style.transform = `translateZ(${-3*c2*S}px)`;
+  const tIn = clamp(c2*3)*(1-d2);
+  tLF.d.style.transform = `translateZ(${-5*d2*S}px) rotateY(${TAB_IN*110*tIn}deg)`;
+  tRB.d.style.transform = `translateZ(${-5*d2*S}px) rotateY(${-TAB_IN*110*tIn}deg)`;
+  const st = Math.min(NS-1, Math.max(0, Math.floor(P*NS - 1e-9)));
+  document.getElementById('stepText').textContent = P===0 ? 'The two pieces crossed, the handle strip lying on the end piece. Press Play or Next step.' : STEPS[st];
+  document.getElementById('slider').value = Math.round(P*1000);
+}
+document.getElementById('slider').oninput = e => { stopPlay(); setP(e.target.value/1000); };
+let timer = null;
+function stopPlay(){ if(timer){ cancelAnimationFrame(timer); timer=null; } document.getElementById('play').textContent='Play'; }
+function animateTo(target, ms){
+  stopPlay(); const start = P, t0 = performance.now();
+  const tick = now => { const k = clamp((now-t0)/ms); setP(start+(target-start)*k); if(k<1) timer = requestAnimationFrame(tick); else stopPlay(); };
+  timer = requestAnimationFrame(tick);
+}
+document.getElementById('play').onclick = () => {
+  if(timer){ stopPlay(); return; }
+  if(P>=1) setP(0);
+  animateTo(1, 13000*(1-P)+200); document.getElementById('play').textContent='Pause';
+};
+document.getElementById('next').onclick = () => animateTo(Math.min(1, (Math.floor(P*NS+1e-6)+1)/NS), 1600);
+document.getElementById('prev').onclick = () => animateTo(Math.max(0, (Math.ceil(P*NS-1e-6)-1)/NS), 1000);
+document.getElementById('colours').onclick = e => { real = !real; e.target.textContent = real ? 'Explain colours' : 'Show real kraft'; redraw(); drawPlan(); drawKey(); };
+(function(){ const st = document.getElementById('stage'); let drag=null;
+  st.onpointerdown = e => { drag = {x:e.clientX,y:e.clientY,rx:rotX,rz:rotZ}; st.setPointerCapture(e.pointerId); st.style.cursor='grabbing'; };
+  st.onpointermove = e => { if(!drag) return; rotZ = drag.rz + (e.clientX-drag.x)*0.4; rotX = Math.max(10,Math.min(88, drag.rx - (e.clientY-drag.y)*0.3)); setP(P); };
+  st.onpointerup = () => { drag=null; st.style.cursor='grab'; };
+})();
+function drawKey(){
+  const items = [['base','Base, two layers where the pieces cross'],['wall','Front and back walls'],['end','End walls and soft corners'],['wing','Wings'],['handle','Bag handles'],['tab','Wing handles']];
+  document.getElementById('key').innerHTML = real ? '' : items.map(([z,t])=>`<span><i style="background:${COL[z]}"></i>${t}</span>`).join('');
+}
+
+// ---------- flat pieces (base origin at the base's top left corner) ----------
+const XL = -H-EAR, XLT = -H-HH, XR = L+H+EAR, XRT = L+H+HH;
+const rot = ([x,y]) => [L-x, W-y];                  // the end piece's right half is its left half turned round
+const fmt = pts => pts.map(p=>p.join(',')).join(' ');
+function endLeftParts(){
+  return {
+    end:  [[-H,yA],[0,yA],[0,yB],[-H,yB]],
+    wLF:  [[-H,yA],[-H,yA-WL],[0,yA-WB],[0,yA]],
+    wLB:  [[XL,yB],[XL,yB+WL],[0,yB+WB],[0,yB]],
+  };
+}
+function tabPath(xTop, y0, dir){   // dir -1: sticks out to the left
+  const xo = xTop + dir*HH, r = 8, ya = y0, yb = y0 + HW;
+  return dir<0 ? `M${xTop},${ya} H${xo+r} Q${xo},${ya} ${xo},${ya+r} V${yb-r} Q${xo},${yb} ${xo+r},${yb} H${xTop} Z`
+               : `M${xTop},${ya} H${xo-r} Q${xo},${ya} ${xo},${ya+r} V${yb-r} Q${xo},${yb} ${xo-r},${yb} H${xTop} Z`;
+}
+function tabHole(xTop, y0, dir){
+  const r = HOLE.h/2, x0 = dir<0 ? xTop-HOLE.fromTop-HOLE.h : xTop+HOLE.fromTop, ya = y0+(HW-HOLE.w)/2;
+  return `M${x0},${ya+r} A${r},${r} 0 0 1 ${x0+HOLE.h},${ya+r} V${ya+HOLE.w-r} A${r},${r} 0 0 1 ${x0},${ya+HOLE.w-r} Z`;
+}
+const tabLY = yA - tab1, tabRY = W - yA + tab0;     // top of each wing handle along y
+function endOutline(){
+  // clockwise from the top of the base's left soft corner
+  const r = 8;
+  return `M${R},0 H${L-R} A${R},${R} 0 0 1 ${L},${R} V${W-yB-WB} L${XR},${W-yB-WL} V${W-yB} H${L+H} V${W-yA} `+
+    `V${tabRY} H${XRT-r} Q${XRT},${tabRY} ${XRT},${tabRY+r} V${tabRY+HW-r} Q${XRT},${tabRY+HW} ${XRT-r},${tabRY+HW} H${L+H} `+
+    `V${W-yA+WL} L${L},${W-yA+WB} V${W-R} A${R},${R} 0 0 1 ${L-R},${W} H${R} A${R},${R} 0 0 1 0,${W-R} V${yB+WB} L${XL},${yB+WL} V${yB} H${-H} V${yA} `+
+    `V${tabLY+HW} H${XLT+r} Q${XLT},${tabLY+HW} ${XLT},${tabLY+HW-r} V${tabLY+r} Q${XLT},${tabLY} ${XLT+r},${tabLY} H${-H} `+
+    `V${yA-WL} L0,${yA-WB} V${R} A${R},${R} 0 0 1 ${R},0 Z`;
+}
+function endSlits(){
+  const x = -H-SLIT_UP;
+  const a = [[x,yB+sl0],[x,yB+sl1]];
+  const b = a.map(rot);
+  return [a,b];
+}
+function endSVG(showFill, lw){
+  let s = '';
+  const P = endLeftParts();
+  if(showFill){
+    s += `<rect x="0" y="0" width="${L}" height="${W}" rx="${R}" fill="${fill('base')}"/>`;
+    [['end',P.end],['wing',P.wLF],['wing',P.wLB]].forEach(([z,pts]) => {
+      s += `<polygon points="${fmt(pts)}" fill="${fill(z)}"/><polygon points="${fmt(pts.map(rot))}" fill="${fill(z)}"/>`;
+    });
+    // pale bands for the unscored soft corners
+    [[yA,R],[W-R,yB]].forEach(([y0,y1]) => {
+      s += `<rect x="${-H}" y="${y0}" width="${H}" height="${y1-y0}" fill="#fff" opacity="0.35"/>`;
+      s += `<rect x="${L}" y="${W-y1}" width="${H}" height="${y1-y0}" fill="#fff" opacity="0.35"/>`;
+    });
+    s += `<path d="${tabPath(-H, tabLY, -1)} ${tabHole(-H, tabLY, -1)}" fill="${fill('tab')}" fill-rule="evenodd"/>`;
+    s += `<path d="${tabPath(L+H, tabRY, 1)} ${tabHole(L+H, tabRY, 1)}" fill="${fill('tab')}" fill-rule="evenodd"/>`;
+  } else s += `<path d="${endOutline()} ${tabHole(-H, tabLY, -1)} ${tabHole(L+H, tabRY, 1)}" fill="#e7d3a8" fill-rule="evenodd"/>`;
+  s += `<path d="${endOutline()}" fill="none" stroke="#000" stroke-width="${lw}" stroke-linejoin="round"/>`;
+  s += `<path d="${tabHole(-H, tabLY, -1)} ${tabHole(L+H, tabRY, 1)}" fill="none" stroke="#000" stroke-width="${lw}"/>`;
+  endSlits().forEach(([p,q]) => s += `<path d="M${p[0]},${p[1]} L${q[0]},${q[1]}" stroke="#000" stroke-width="${lw*2.2}" stroke-linecap="round"/>`);
+  [`M0,${R} V${W-R}`,`M${L},${R} V${W-R}`].forEach(f => s += `<path d="${f}" stroke="#d62b1f" stroke-width="${lw}" stroke-dasharray="${lw*6} ${lw*4}"/>`);
+  const tf = logoLB(-H+LOGO_DOWN, yB+LOGO_U);
+  s += logoPath(tf, '#116B9E') + logoPath(`translate(${L},${W}) rotate(180) ` + tf, '#116B9E');
+  return s;
+}
+// the end piece shown from the outside: the face that is up on the laser bed
+const outside = inner => `<g transform="translate(${L},0) scale(-1,1)">${inner}</g>`;
+function stripOutline(){
+  const r=8, top=-H-HH, bot=W+H+HH;
+  return `M${R},${-H} H${hx0} V${top+r} Q${hx0},${top} ${hx0+r},${top} H${hx1-r} Q${hx1},${top} ${hx1},${top+r} V${-H} H${L-R} V0 A${R},${R} 0 0 1 ${L},${R} V${W-R} A${R},${R} 0 0 1 ${L-R},${W} V${W+H} H${hx1} V${bot-r} Q${hx1},${bot} ${hx1-r},${bot} H${hx0+r} Q${hx0},${bot} ${hx0},${bot-r} V${W+H} H${R} V${W} A${R},${R} 0 0 1 0,${W-R} V${R} A${R},${R} 0 0 1 ${R},0 Z`;
+}
+function stripHoles(){
+  const x0 = hx0+(HW-HOLE.w)/2, r = HOLE.h/2;
+  return [-H-HOLE.fromTop-HOLE.h, W+H+HOLE.fromTop].map(y => `M${x0+r},${y} H${x0+HOLE.w-r} A${r},${r} 0 0 1 ${x0+HOLE.w-r},${y+HOLE.h} H${x0+r} A${r},${r} 0 0 1 ${x0+r},${y} Z`).join(' ');
+}
+function stripSVG(showFill, lw){
+  let s = '';
+  if(showFill){
+    s += `<rect x="0" y="0" width="${L}" height="${W}" rx="${R}" fill="${fill('base')}"/>`;
+    s += `<rect x="${R}" y="${-H}" width="${L-2*R}" height="${H}" fill="${fill('wall')}"/><rect x="${R}" y="${W}" width="${L-2*R}" height="${H}" fill="${fill('wall')}"/>`;
+    s += `<rect x="${hx0}" y="${-H-HH}" width="${HW}" height="${HH}" rx="8" fill="${fill('handle')}"/><rect x="${hx0}" y="${-H-0.5}" width="${HW}" height="10" fill="${fill('handle')}"/>`;
+    s += `<rect x="${hx0}" y="${W+H}" width="${HW}" height="${HH}" rx="8" fill="${fill('handle')}"/><rect x="${hx0}" y="${W+H-9.5}" width="${HW}" height="10" fill="${fill('handle')}"/>`;
+    s += `<path d="${stripHoles()}" fill="#fffaf0"/>`;
+  } else s += `<path d="${stripOutline()} ${stripHoles()}" fill="#e7d3a8" fill-rule="evenodd"/>`;
+  s += `<path d="${stripOutline()} ${stripHoles()}" fill="none" stroke="#000" stroke-width="${lw}" stroke-linejoin="round"/>`;
+  [`M${R},0 H${L-R}`,`M${R},${W} H${L-R}`].forEach(f => s += `<path d="${f}" stroke="#d62b1f" stroke-width="${lw}" stroke-dasharray="${lw*6} ${lw*4}"/>`);
+  return s;
+}
+function T(x,y,txt,size=7,anchor='middle',col='#2b2622',rot=0){ return `<text x="${x}" y="${y}" font-size="${size}" text-anchor="${anchor}" fill="${col}" ${rot?`transform="rotate(${rot} ${x} ${y})"`:''}>${txt}</text>`; }
+function dim(x1,y1,x2,y2,label,off){
+  const horiz = y1===y2;
+  const a = horiz ? `M${x1},${y1+off} H${x2}` : `M${x1+off},${y1} V${y2}`;
+  const tx = horiz ? (x1+x2)/2 : x1+off-3, ty = horiz ? y1+off-2.5 : (y1+y2)/2;
+  return `<path d="${a}" stroke="#116B9E" stroke-width="0.5" marker-start="url(#ar)" marker-end="url(#ar)"/>` + T(tx,ty,label,6.5,'middle','#116B9E',horiz?0:-90);
+}
+function drawPlan(){
+  const AX = XRT + 40;
+  let s = `<defs><marker id="ar" viewBox="0 0 6 6" refX="3" refY="3" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="#116B9E"/></marker></defs>`;
+  s += outside(endSVG(true, 0.6));
+  s += `<g transform="translate(${AX},0)">${stripSVG(true, 0.6)}</g>`;
+  s += T(L/2, W/2-2, 'BASE, LOWER LAYER', 7.5); s += T(L/2, W/2+8, 'end piece', 6.5);
+  s += T(-H/2, W/2+2, 'END', 8); s += T(L+H/2, W/2+2, 'END', 8);
+  s += T(L+H/2, yA-40, 'FIRST WING', 6.5); s += T(L+H/2-18, yB+30, 'SECOND WING', 6.5);
+  s += T(-H/2+18, yA-30, 'SECOND WING', 6.5); s += T(-H/2, yB+40, 'FIRST WING', 6.5);
+  s += T(XRT-HH/2, tabLY-5, 'wing handle', 6, 'middle', '#b0466e'); s += T(XLT+HH/2, tabRY+HW+10, 'wing handle', 6, 'middle', '#b0466e');
+  s += T(L+H/2, R-4, 'soft corner', 5.5, 'middle', '#2b2622');
+  s += T(AX+L/2, W/2-2, 'BASE, UPPER LAYER', 7.5); s += T(AX+L/2, W/2+8, 'handle strip', 6.5);
+  s += T(AX+L/2, -H/2, 'FRONT WALL', 8); s += T(AX+L/2, W+H/2, 'BACK WALL', 8);
+  s += dim(XLT, yA-WL, XRT, yA-WL, `${Math.round(XRT-XLT)} including wing handles`, -12);
+  s += dim(XLT, yA-WL, XLT, W-yA+WL, '', -10) + T(XLT-13, W/2, `${Math.round(W-2*yA+2*WL)}`, 6.5, 'middle', '#116B9E', -90);
+  s += dim(AX, W+H+HH, AX+L, W+H+HH, '171', 12);
+  s += dim(AX+L, -H-HH, AX+L, W+H+HH, '', 14) + T(AX+L+11, W/2, '436', 6.5, 'middle', '#116B9E', -90);
+  s += T(XLT, W-yA+WL+24, 'Seen from the outside.   Solid black: cut.   Red dashes: engraved fold.   Blue: engraved logo.   Pale bands: unscored.   Thick black: slit.', 6.5, 'start');
+  document.getElementById('plan').innerHTML = s;
+}
+function drawSheet(){
+  const G = 8, M = 4;
+  let s = `<rect x="0" y="0" width="1000" height="1200" fill="#e9d7b0" stroke="#7b6c55" stroke-width="3"/>`;
+  let lab = '';
+  const label = (x,y,t) => { lab += T(1000-x,y,t,22,'middle','#5a3b1c'); return ''; };
+  s += '<g transform="translate(1000,0) scale(-1,1)">';
+  const endP = (x,y,n) => `<g transform="translate(${x},${y})">${endSVG(false, 1.6)}</g>` + label(x+L/2, y+W/2+8, 'E'+n);
+  const strip = (x,y,n) => `<g transform="translate(${x},${y})">${stripSVG(false, 1.6)}</g>` + label(x+L/2, y+W/2+8, 'H'+n);
+  // column 1 body starts after its left wing handles; column 2 starts after column 1's right wing handles
+  const ox1 = M + (XL - XLT) - XL;
+  const ox2 = ox1 + (XR - XL) + G + (XRT - XR);
+  let e = 0, h = 0, bottom = 0;
+  [ox1, ox2].forEach(ox => {
+    const y1 = M - (yA - WL);
+    const ya = y1 + W + G + H + HH;
+    const y2 = ya + W + H + HH + G;
+    s += endP(ox, y1, ++e); s += strip(ox, ya, ++h); s += endP(ox, y2, ++e);
+    bottom = y2 + W - yA + WL;
+  });
+  let y = bottom + G;
+  for(let i=0;i<2;i++){
+    const x = M + i*(2*(H+HH)+W+G);
+    s += `<g transform="matrix(0,1,1,0,${x+H+HH},${y})">${stripSVG(false, 1.6)}</g>`;
+    s += label(x+H+HH+W/2, y+L/2+8, 'H'+(++h));
+  }
+  s += '</g>' + lab;
+  s += T(500, -8, '100 cm', 22, 'middle', '#7b6c55');
+  s += T(1018, 600, '120 cm', 22, 'middle', '#7b6c55', 90);
+  s += T(500, 1232, '4 end pieces (E) + 4 handle strips (H) = 4 bags.', 22, 'middle', '#2b2622');
+  document.getElementById('sheet').innerHTML = s;
+  return {right: ox2 + XRT, bottom: y + L};
+}
+drawPlan(); drawSheet(); drawKey(); setP(0);
+</script>
+</body>
+</html>
